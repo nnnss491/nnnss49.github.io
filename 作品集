@@ -1,0 +1,75 @@
+PS F:\1111\nie> 
+PS F:\1111\nie> cd f:\1111\nie\nie
+PS F:\1111\nie\nie> 
+PS F:\1111\nie\nie> # 初始化Git仓库
+PS F:\1111\nie\nie> git init       
+git : 无法将“git”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后
+再试一次。
+所在位置 行:1 字符: 1
++ git init
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS F:\1111\nie\nie>
+PS F:\1111\nie\nie> # 配置Git用户信息
+PS F:\1111\nie\nie> git config user.name "您的GitHub用户名"
+git : 无法将“git”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后
+再试一次。
+所在位置 行:1 字符: 1
++ git config user.name "您的GitHub用户名"
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS F:\1111\nie\nie> git config user.email "您的GitHub邮箱"
+git : 无法将“git”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后
+再试一次。
+所在位置 行:1 字符: 1
++ git config user.email "您的GitHub邮箱"
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ PS F:\1111\nie> 
+PS F:\1111\nie> git remote add origin https://github.com/yourusername/yourusername.github.io.git
+git : 无法将“git”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后
+再试一次。
+所在位置 行:1 字符: 1
++ git remote add origin https://github.com/yourusername/yourusername.gi ...
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS F:\1111\nie>PS F:\1111\nie> 
+PS F:\1111\nie> git add .
+git : 无法将“git”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后
+再试一次。
+所在位置 行:1 字符: 1
++ git add .
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS F:\1111\nie>
+PS F:\1111\nie> # 提交文件
+PS F:\1111\nie> git commit -m "Initial commit"
+git : 无法将“git”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后
+再试一次。
+所在位置 行:1 字符: 1
++ git commit -m "Initial commit"
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS F:\1111\nie>
+PS F:\1111\nie> # 推送到GitHub
+PS F:\1111\nie> git push -u origin master
+git : 无法将“git”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后
+再试一次。
+所在位置 行:1 字符: 1
++ git push -u origin master
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS F:\1111\nie>
